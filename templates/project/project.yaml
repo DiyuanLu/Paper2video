@@ -1,0 +1,9 @@
+# Paper2video project metadata
+title: Paper video
+pptx: presentation.pptx
+output_prefix: paper
+# slide_count: null  # auto-detected from PPTX if omitted
+fps: 30
+width: 1920
+height: 1080
+lead_out_s: 0.4
